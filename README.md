@@ -1,39 +1,43 @@
 # Password Generator — Full Stack
 
-Este projeto é um **gerador de senhas funcional**, desenvolvido para portfólio, unindo **frontend e backend** com foco em organização, tipagem e arquitetura básica.
+A full-stack password generator built with a focus on clean architecture, type safety, and frontend-backend integration.
 
-## Objetivo
+## Purpose
 
-Demonstrar a integração entre frontend e backend, uso de TypeScript para tipagem forte e criação de uma API simples para geração de senhas.
+This project demonstrates how to build a simple full-stack application using **TypeScript**, showcasing communication between the frontend and backend while following organized development practices.
 
-## Características
+## Features
 
-- Geração de senhas de forma funcional
-- Comunicação entre frontend e backend
-- Estrutura organizada e tipada
-- Layout moderno voltado para apresentação
+* Secure password generation
+* Frontend and backend integration
+* Strongly typed codebase with TypeScript
+* Clean and responsive user interface
+* Simple and maintainable project structure
 
-## Tecnologias utilizadas
+## Technologies
 
 ### Frontend
-- HTML
-- CSS
-- JavaScript
-- TypeScript
+
+* HTML
+* CSS
+* JavaScript
+* TypeScript
 
 ### Backend
-- Node.js
-- Express
-- TypeScript
 
-## Observações
+* Node.js
+* Express
+* TypeScript
 
-- Funciona localmente
-- Nenhum dado é persistido
-- Projeto focado em aprendizado e portfólio
+## Notes
 
-## Status do projeto
+* Runs locally
+* No data is stored or persisted
+* Built for learning purposes and portfolio presentation
+* Designed as a simple example of full-stack application architecture
 
-- Tipo: Full Stack
-- Uso: Portfólio
-- Estado: Funcional
+## Project Status
+
+* **Type:** Full Stack
+* **Purpose:** Portfolio / Learning
+* **Status:** Functional
